@@ -1,5 +1,11 @@
 # DataGate
 
+[![CI](https://github.com/Ravisudo/DataGate/actions/workflows/ci.yml/badge.svg)](https://github.com/Ravisudo/DataGate/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-TypeScript-20232A?logo=react&logoColor=61DAFB)
+![License](https://img.shields.io/badge/License-MIT-blue.svg)
+
 **Find data problems before they become AI problems.**
 
 DataGate is a local-first AI Dataset Quality Intelligence Platform designed to audit computer-vision datasets before training or evaluation. It discovers detectable file corruption, exact and perceptual near-duplicates, image quality anomalies, YOLO and COCO annotation defects, class distribution imbalances, and cross-split leakage—all on standard CPU hardware without uploading your data to any cloud service.
@@ -141,3 +147,12 @@ Measured with `python scripts/benchmark.py` on Windows 11 (`12th Gen Intel(R) Co
 - [REST API Reference](docs/API.md)
 - [Security & Privacy Policy](docs/SECURITY.md)
 - [Product Roadmap](docs/ROADMAP.md)
+
+---
+
+## Author & License
+
+Built and maintained by **Ravi Kumar** (`@Ravisudo`) — AI / ML Engineer & Data Analyst  
+- **GitHub:** [github.com/Ravisudo](https://github.com/Ravisudo)
+- **LinkedIn:** [linkedin.com/in/ravi-kumar-1217b8321](https://www.linkedin.com/in/ravi-kumar-1217b8321/)
+- **License:** [MIT](LICENSE)
