@@ -1,0 +1,5 @@
+names:
+  0: vehicle
+  1: pedestrian
+  2: traffic_sign
+  3: cyclist
